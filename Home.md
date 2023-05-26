@@ -10,3 +10,13 @@ We want to build a unique pedigree for all kinds of breeding animals. Customers 
 
 # Team Agreement
 ![Unbenannt](https://github.com/dhbw-ka-pm/tinf22b6-pedigree/assets/123720714/5839b750-6482-4a5f-85ab-a05e80ef49ee)
+
+# Processes and Tools
+## Frontend
+- HTML
+- CSS
+
+## Backend
+- Django
+- (JS)
+
