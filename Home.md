@@ -1,9 +1,10 @@
 # Team members/roles
-- Jeremias: (full-stack)
+- Jeremias: Product Owner (full-stack)
+- Marie: Scrum Master (design)
 - Karim: (Frontend)
 - Leon: (full-stack)
 - Dominik: (backend)
-- Marie: (design)
+
 
 # Product idea/vision
 We want to build a unique pedigree for all kinds of breeding animals. Customers are breeder, that need to getr a better overview of their animals. Additional features like a breeding calculator are possible.
