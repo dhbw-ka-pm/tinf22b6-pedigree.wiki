@@ -5,5 +5,4 @@ Das Sprintziel ist eine grobe Struktur zu haben, so dass jede benötigte Seite e
 Das Sprintziel ist die Grundstruktur mit Daten zu füllen. Dazu sollen Beispieldaten erstellt/generiert werden. Das Datenerstellen soll mit einer Eingabemaske möglich sein. Die Daten sollen in der Datenbank abgelegt werden und aus dieser wieder ausgelesen und in der Seite angezeigt werden können.
 
 ## Sprint 3
-
-## Sprint 4
+Das Sprintziel ist funktionierende Dateninfrastruktur zu haben, sowie das Spezial-Feature für Rötig, den Verwandschaftsrechner.
