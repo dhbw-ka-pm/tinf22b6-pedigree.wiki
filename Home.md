@@ -2,7 +2,7 @@
 - Jeremias: Product Owner (full-stack)
 - Marie: Scrum Master (design)
 - Karim: (Frontend)
-- Leon: (full-stack)
+- Leon: (unterstützende Funktion)
 - Dominik: (backend)
 
 
